@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Rime 构建产物与本机状态
+build/
+*.userdb/
+*.userdb.txt
+sync/
+installation.yaml
+user.yaml
+*.bin
+
+# 大词库与语法模型（换机后通过东风破 plum 拉取）
+cn_dicts/
+en_dicts/
+radical_pinyin.dict.yaml
+liangfen.dict.yaml
+zh-hans-t-essay-bgw.gram
